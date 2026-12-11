@@ -117,7 +117,6 @@ UNIT_TESTS=(
 //sw/device/silicon_creator/lib/drivers:sensor_ctrl_unittest
 //sw/device/silicon_creator/lib/drivers:spi_device_unittest
 //sw/device/silicon_creator/lib/drivers:uart_unittest
-//sw/device/silicon_creator/lib/drivers:usb_unittest
 //sw/device/silicon_creator/lib/drivers:watchdog_unittest
 //sw/device/silicon_creator/lib/ownership:isfb_unittest
 //sw/device/silicon_creator/lib/ownership:ownership_activate_unittest

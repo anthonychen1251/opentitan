@@ -243,7 +243,7 @@ void handler(void *ctx, uint8_t ep, usb_transfer_flags_t flags, void *data) {
     if (queue_pending_in_ep0) {
       // Queue an uncollected IN packet on EP0 after the status stage so that
       // the next SETUP packet cancels it in hardware (setting CONFIGIN_0.PEND)
-      // and exercises the cancelled transaction error path in `handle_in`.
+      // and exercises `cancel_if_pending` in `handle_out`.
       queue_pending_in_ep0 = false;
       usb_ep_transfer(kUsbDirIn | 0, NULL, 0, 0);
     }
