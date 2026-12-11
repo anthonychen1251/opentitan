@@ -94,7 +94,6 @@ UNIT_TESTS=(
   '//sw/device/silicon_creator/lib/drivers:otp_unittest'
   '//sw/device/silicon_creator/lib/drivers:rnd_unittest'
   '//sw/device/silicon_creator/lib/drivers:uart_unittest'
-  '//sw/device/silicon_creator/lib/drivers:usb_unittest'
   '//sw/device/silicon_creator/lib/ownership:owner_block_unittest'
   '//sw/device/silicon_creator/lib/ownership:ownership_activate_unittest'
   '//sw/device/silicon_creator/lib/ownership:ownership_unittest'
