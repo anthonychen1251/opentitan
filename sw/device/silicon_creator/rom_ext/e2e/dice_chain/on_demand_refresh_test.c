@@ -58,13 +58,8 @@ static status_t test_on_demand_refresh(void) {
     // empty.
     TRY(!is_flash_page_empty() ? OK_STATUS() : INTERNAL());
 
-    // In on-demand mode cold boot sets kDiceCertGenIds; in on-change mode cold
-    // boot sets kDiceCertGenResponse.
-#ifdef TEST_EXPECT_ON_CHANGE_COLD_BOOT
-    TRY(msg->hdr.type == kDiceCertGenResponse ? OK_STATUS() : INTERNAL());
-#else
+    // In Hybrid mode, msg type should be kDiceCertGenIds on cold boot.
     TRY(msg->hdr.type == kDiceCertGenIds ? OK_STATUS() : INTERNAL());
-#endif
 
     uint64_t cdi0_id = read_64(msg->ids.mldsa_cdi0_id);
     uint64_t cdi1_id = read_64(msg->ids.mldsa_cdi1_id);

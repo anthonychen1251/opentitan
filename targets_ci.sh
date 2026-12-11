@@ -1113,6 +1113,7 @@ UNRELATED_HARDENED_COMPARISON_TESTS=(
 # //sw/device/silicon_creator/rom_ext:rom_ext_isfb_error_hardened_comparison_test
 # //sw/device/silicon_creator/rom_ext:rom_ext_on_change_dice_mldsa_hardened_comparison_test
 # //sw/device/silicon_creator/rom_ext:rom_ext_on_demand_dice_mldsa_hardened_comparison_test
+# //sw/device/silicon_creator/rom_ext:rom_ext_on_demand_dice_mldsa87_hardened_comparison_test
 # //sw/device/silicon_creator/rom_ext:rom_ext_owner_update_anyversion_hardened_comparison_test
 # //sw/device/silicon_creator/rom_ext:rom_ext_usbdfu_anyversion_hardened_comparison_test
 )

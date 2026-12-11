@@ -355,7 +355,6 @@ opentitan_test(
     name = "mldsa87_refresh_test",
     srcs = ["on_demand_refresh_test.c"],
     defines = [
-        "TEST_EXPECT_ON_CHANGE_COLD_BOOT=1",
         "TEST_EXPECTED_UDS_PUB_LEN=2592",
     ],
     exec_env = {
@@ -364,14 +363,14 @@ opentitan_test(
         "//hw/top_earlgrey:sim_qemu_rom_ext": None,
     },
     fpga = fpga_params(
-        rom_ext = "//sw/device/silicon_creator/rom_ext:rom_ext_dice_mldsa87",
+        rom_ext = "//sw/device/silicon_creator/rom_ext:rom_ext_on_demand_dice_mldsa87",
         test_cmd = """
             console --non-interactive --exit-success='{exit_success}' --exit-failure='{exit_failure}' --timeout=60s
         """,
         testopt_clear_before_test = "True",
     ),
     qemu = qemu_params(
-        rom_ext = "//sw/device/silicon_creator/rom_ext:rom_ext_dice_mldsa87",
+        rom_ext = "//sw/device/silicon_creator/rom_ext:rom_ext_on_demand_dice_mldsa87",
     ),
     slot_spec = ROM_EXT_VARIATIONS["dice_mldsa"].slot_spec,
     deps = [
